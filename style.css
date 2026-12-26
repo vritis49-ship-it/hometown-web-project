@@ -1,0 +1,135 @@
+/* ASSIGNMENT REQUIREMENT: External CSS Style Sheet */
+
+/* GLOBAL RESET */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    /* Changed to standard system fonts so no URL is needed */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    /* Creative Background: A soft gradient mesh */
+    background: linear-gradient(120deg, #fdfbfb 0%, #ebedee 100%);
+    color: #444;
+    line-height: 1.6;
+}
+
+/* --- HEADER: COLORFUL GRADIENT --- */
+header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+    border-bottom-left-radius: 50% 20px;
+    border-bottom-right-radius: 50% 20px;
+    box-shadow: 0 10px 30px rgba(118, 75, 162, 0.3);
+}
+
+header h1 {
+    font-size: 3rem;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+    margin-bottom: 10px;
+}
+
+/* --- NAVIGATION --- */
+nav {
+    background: #fff;
+    text-align: center;
+    padding: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+/* REQUIREMENT: Anchor Tag Hover Formatting [cite: 28] */
+nav a {
+    text-decoration: none;
+    color: #764ba2;
+    font-weight: 700;
+    margin: 0 15px;
+    padding: 10px 20px;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    background-color: #764ba2;
+    color: #fff;
+    box-shadow: 0 4px 15px rgba(118, 75, 162, 0.4);
+    transform: translateY(-2px);
+}
+
+/* --- LAYOUT & CARDS --- */
+.container {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* REQUIREMENT: Generic Class Definition [cite: 26] */
+.card {
+    background: white;
+    padding: 40px;
+    margin-bottom: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease;
+    border-left: 5px solid #764ba2;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* REQUIREMENT: Style that formats paragraphs [cite: 25] */
+p {
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+    color: #555;
+}
+
+/* HEADINGS */
+h2 {
+    color: #333;
+    font-size: 2rem;
+    margin-bottom: 20px;
+    position: relative;
+    display: inline-block;
+}
+
+h2::after {
+    content: '';
+    display: block;
+    width: 50%;
+    height: 4px;
+    background: #764ba2;
+    border-radius: 2px;
+    margin-top: 5px;
+}
+
+/* --- IMAGES & PROFILE --- */
+.profile-frame {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* ROUND PROFILE PICTURE CODE */
+.round-pic {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 8px solid white;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+
+
+/* --- FOOTER --- */
+footer {
+    text-align: center;
+    padding: 40px;
+    background: #333;
+    color: #bbb;
+    margin-top: 50px;
+}

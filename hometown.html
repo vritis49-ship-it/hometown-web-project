@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Vapi - Hometown</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <style>
+        .vapi-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-top: 20px;
+        }
+
+        .place-box {
+            background: #fff;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+            border: 1px solid #f0f0f0;
+        }
+
+        .place-box:hover { transform: translateY(-5px); }
+
+        .place-img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-bottom: 3px solid #764ba2;
+        }
+
+        .place-info { padding: 20px; }
+        .place-info h3 { color: #764ba2; margin-bottom: 10px; }
+
+        .culture-grid { display: flex; flex-wrap: wrap; gap: 30px; }
+        .culture-text { flex: 1; min-width: 300px; }
+
+        .food-list { list-style: none; margin-top: 15px; }
+        .food-list li {
+            background: #fff8e1;
+            color: #d35400;
+            padding: 10px;
+            margin-bottom: 8px;
+            border-radius: 8px;
+            font-weight: 600;
+            border-left: 4px solid #ff9800;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>My Hometown: Vapi</h1>
+        <p>The City of Chemicals, Culture & Contrast</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home Page</a>
+        <a href="hometown.html" class="active">Hometown</a>
+        <a href="activity.html">My Fav Activity</a>
+    </nav>
+
+    <div class="container">
+        
+        <section class="card">
+            <h2>📍 Location & Scenery</h2>
+            <p>Vapi is a bustling city situated in the <strong>Valsad district</strong> of Gujarat. Geographically, it sits on the banks of the <strong>Damanganga River</strong>, acting as a vibrant gateway between the state of Gujarat and the Union Territories of Daman and Dadra & Nagar Haveli.</p>
+            <p>The scenery is a unique blend of massive industrial landscapes—earning it the nickname "City of Chemicals"—and lush green residential pockets like Chala.</p>
+            
+            <div style="margin-top: 20px; text-align: center;">
+                <img src="images/scenery.jpg" alt="Vapi Scenery" style="width: 100%; max-height: 400px; object-fit: cover; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
+                <p style="font-size: 0.9rem; color: #888; margin-top: 10px; font-style: italic;">A glimpse of the city landscape.</p>
+            </div>
+        </section>
+
+        <section class="card">
+            <div class="culture-grid">
+                <div class="culture-text">
+                    <h2>👨‍👩‍👧‍👦 People & Culture</h2>
+                    <p>The people of Vapi are its true strength. It is a cosmopolitan hub where families from all over India settle for work. Despite this diversity, the core culture is deeply Gujarati. We are known for our hospitality, business mindset, and love for festivals.</p>
+                    <p>During <strong>Navratri</strong>, the city transforms. The streets are filled with music, lights, and people performing <em>Garba</em> (folk dance) late into the night.</p>
+                </div>
+
+                <div class="culture-text">
+                    <h2>🍛 The Food Scene</h2>
+                    <p>Food is an emotion in Vapi. Influenced heavily by nearby Mumbai, our street food is spicy and vibrant.</p>
+                    <ul class="food-list">
+                        <li>🔥 <strong>Dabeli:</strong> A spicy potato slider originating from Kutch.</li>
+                        <li>🥔 <strong>Vada Pav:</strong> The favorite snack of the working class.</li>
+                        <li>🥬 <strong>Umbadiyu:</strong> A winter delicacy of roasted wild beans.</li>
+                        <li>🍽️ <strong>Gujarati Thali:</strong> A wholesome meal of Dal, Bhaat, and Shaak.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>📸 Explore Vapi Areas</h2>
+            <p>Click on the images below to learn more about these specific areas:</p>
+            
+            <div class="vapi-grid">
+                
+                <div class="place-box">
+                    <a href="https://en.wikipedia.org/wiki/Vapi" target="_blank">
+                        <img src="images/chala.jpg" alt="Chala Residential Area" class="place-img">
+                    </a>
+                    <div class="place-info">
+                        <h3>Chala Area</h3>
+                        <p>The peaceful, residential heart of Vapi. Known for its greenery and the grand Swaminarayan Temple.</p>
+                    </div>
+                </div>
+
+                <div class="place-box">
+                    <a href="https://www.tripadvisor.in/Tourism-g1235942-Vapi_Valsad_District_Gujarat-Vacations.html" target="_blank">
+                        <img src="images/gunjan.jpg" alt="Gunjan Market Area" class="place-img">
+                    </a>
+                    <div class="place-info">
+                        <h3>Gunjan Area</h3>
+                        <p>The entertainment district. This area never sleeps and is packed with cinemas and shopping malls.</p>
+                    </div>
+                </div>
+
+                <div class="place-box">
+                    <a href="https://www.gujarattourism.com/south-zone/valsad/vapi.html" target="_blank">
+                        <img src="images/town.jpg" alt="Vapi Old Town" class="place-img">
+                    </a>
+                    <div class="place-info">
+                        <h3>Vapi Town</h3>
+                        <p>The historic center near the railway station. It is a chaotic, energetic market.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="card" style="background-color: #f3f4f6;">
+            <h2>🔗 Further Information</h2>
+            <p>To plan a visit or learn more about the region, check these resources:</p>
+            <ul>
+                <li><a href="https://www.gujarattourism.com/" target="_blank" style="color:#764ba2; font-weight:bold;">Gujarat Tourism Official Website</a></li>
+                <li><a href="https://valsad.nic.in/" target="_blank" style="color:#764ba2; font-weight:bold;">Valsad District Administration</a></li>
+            </ul>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>Created by Vriti Shah | Student ID: 14754295</p>
+        <p style="margin-top: 10px;">
+            Contact Me: <a href="mailto:Vriti.Shah@student.uts.edu.au">Vriti.Shah@student.uts.edu.au</a>
+        </p>
+    </footer>
+
+</body>
+</html>

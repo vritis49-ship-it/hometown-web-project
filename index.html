@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Vriti Shah | Creative Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <style>
+        /* REQUIREMENT: Embedded Styles [cite: 30] */
+        
+        .hero-section {
+            display: flex;
+            align-items: center;
+            gap: 50px;
+        }
+
+        .hero-text { flex: 1; }
+        .hero-img { flex: 1; text-align: center; }
+
+        .tag {
+            display: inline-block;
+            background: linear-gradient(45deg, #ff9a9e 0%, #fad0c4 99%);
+            color: #fff;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: bold;
+            margin-right: 10px;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+        }
+
+        /* REQUIREMENT: ID selector [cite: 31] */
+        #quote {
+            font-family: 'Brush Script MT', cursive; /* Standard creative font */
+            color: #764ba2;
+            font-size: 1.4rem;
+        }
+
+        /* REQUIREMENT: Contextual style [cite: 33] */
+        .edu-item h3 { color: #2c3e50; margin-bottom: 5px; }
+        .edu-item span { color: #888; font-style: italic; }
+
+        @media (max-width: 768px) {
+            .hero-section { flex-direction: column-reverse; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>VRITI SHAH</h1>
+        <p>Creative • Tech • Energetic</p>
+        <p style="font-size: 0.9rem; opacity: 0.8;">Student ID: 14754295</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home Page</a>
+        <a href="hometown.html">My Hometown</a>
+        <a href="activity.html">My Fav Activity</a>
+    </nav>
+
+    <div class="container">
+        
+        <section class="card">
+            <div class="hero-section">
+                <div class="hero-text">
+                    <h2>Hello There! 👋</h2>
+                    <p>I am <strong>Vriti Shah</strong>, a student at <strong>GLS-UTSC</strong> pursuing a Bachelor's in IT. I blend technical logic with creative artistry.</p>
+                    
+                    <p>My world revolves around coding, video editing for my page <a href="https://instagram.com/_vrxtae_" target="_blank" style="color:#764ba2; font-weight:bold;">@_vrxtae_</a>, and dancing to the beat.</p>
+                    
+                    <div style="background:#f3e5f5; padding:15px; border-radius:10px; margin:20px 0; border-left:4px solid #ab47bc;">
+                        <span id="quote">"Creativity is intelligence having fun." – Albert Einstein</span>
+                    </div>
+
+                    <div style="margin-top: 20px;">
+                        <span class="tag">🏉 Rugby Player</span>
+                        <span class="tag">💃 Hip Hop</span>
+                        <span class="tag">🎬 Video Editing</span>
+                    </div>
+                </div>
+                
+                <div class="hero-img">
+                    <img src="images/me.jpg" alt="Vriti Shah" class="round-pic">
+                </div>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>My Education</h2>
+            
+            <div class="edu-item" style="margin-bottom: 20px;">
+                <h3>🎓 GLS-UTSC</h3>
+                <p>Bachelor's Of Information Technology</p>
+                <span>Status: Current</span>
+            </div>
+            <hr style="border: 0; border-top: 1px solid #eee; margin: 15px 0;">
+
+            <div class="edu-item" style="margin-bottom: 20px;">
+                <h3>🏫 Shree Jain Yuvak Mandal, Vapi</h3>
+                <p>Completed HSC (Class 12th)</p>
+                <span>Year: 2024-25</span>
+            </div>
+            <hr style="border: 0; border-top: 1px solid #eee; margin: 15px 0;">
+
+            <div class="edu-item">
+                <h3>🎒 Mount Litera Zee School, Naroli</h3>
+                <p>Completed SSC (Class 10th)</p>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>Created by Vriti Shah | Student ID: 14754295</p>
+        <p style="margin-top: 10px;">
+            Contact Me: <a href="mailto:Vriti.Shah@student.uts.edu.au">Vriti.Shah@student.uts.edu.au</a>
+        </p>
+    </footer>
+
+</body>
+</html>

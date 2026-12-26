@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Reading List</title>
+    
+    <style>
+        /* --- COPYING THE THEME FROM STYLE.CSS FOR CONSISTENCY --- */
+        
+        /* GLOBAL RESET */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            /* Using standard system fonts (No external URLs) */
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            /* Same soft gradient background as Home page */
+            background: linear-gradient(120deg, #fdfbfb 0%, #ebedee 100%);
+            color: #444;
+            line-height: 1.6;
+        }
+
+        /* REQUIREMENT: Selector for two or more tags [cite: 44] */
+        h1, h2, h3 {
+            color: #333;
+            margin-bottom: 15px;
+        }
+
+        /* --- HEADER STYLE (Matches Home Page) --- */
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+            border-bottom-left-radius: 50% 20px;
+            border-bottom-right-radius: 50% 20px;
+            box-shadow: 0 10px 30px rgba(118, 75, 162, 0.3);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+
+        /* --- NAVIGATION STYLE (Matches Home Page) --- */
+        nav {
+            background: #fff;
+            text-align: center;
+            padding: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        /* REQUIREMENT: Hover style applied to <a> tag [cite: 47] */
+        nav a {
+            text-decoration: none;
+            color: #764ba2;
+            font-weight: 700;
+            margin: 0 15px;
+            padding: 10px 20px;
+            border-radius: 30px;
+            transition: all 0.3s ease;
+        }
+
+        nav a:hover {
+            background-color: #764ba2;
+            color: #fff;
+            box-shadow: 0 4px 15px rgba(118, 75, 162, 0.4);
+            transform: translateY(-2px);
+        }
+
+        /* --- LAYOUT CONTAINER --- */
+        .container {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        /* REQUIREMENT: Selector for a class [cite: 45] */
+        .card {
+            background: white;
+            padding: 40px;
+            margin-bottom: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+            border-left: 5px solid #764ba2; /* Purple accent */
+        }
+
+        /* --- STACK OF BOOKS IMAGE STYLE --- */
+        .stack-img {
+            width: 100%;
+            height: 300px; /* Big and beautiful */
+            object-fit: cover;
+            border-radius: 15px;
+            margin-bottom: 25px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+        }
+
+        /* --- BOOK LIST GRID --- */
+        .book-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        /* REQUIREMENT: Contextual style (CSS style applied to a tag within another tag) [cite: 46] */
+        .book-card img {
+            width: 120px;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 5px;
+            box-shadow: 3px 3px 10px rgba(0,0,0,0.2);
+        }
+
+        .book-card {
+            background: #fff;
+            border: 1px solid #eee;
+            padding: 20px;
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            transition: transform 0.3s ease;
+        }
+
+        .book-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            border-color: #764ba2;
+        }
+
+        .book-details h3 {
+            margin: 0 0 5px 0;
+            color: #764ba2;
+        }
+        
+        .book-link {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* --- FOOTER STYLE (Matches Home Page) --- */
+        footer {
+            text-align: center;
+            padding: 40px;
+            background: #333;
+            color: #bbb;
+            margin-top: 50px;
+        }
+
+        footer a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>My Reading List</h1>
+        <p>Books • Focus • Imagination</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home Page</a>
+        <a href="hometown.html">Hometown</a>
+        <a href="activity.html">My Fav Activity</a>
+    </nav>
+
+    <div class="container">
+        
+        <section class="card">
+            <img src="images/imageOfBooks.png" alt="Stack of Books in a library" class="stack-img">
+
+            <h2>Why I Love Reading</h2>
+            <p>Reading is my ultimate intellectual escape. In a fast-paced digital world, opening a book allows me to slow down, focus, and explore complex narratives. Whether it is high fantasy or psychological thrillers, reading stimulates the imagination in a unique way.</p>
+            
+            <div style="background-color: #f3e5f5; padding: 20px; border-radius: 10px; margin-top: 20px;">
+                <h3 style="color: #764ba2; border-bottom: 2px dashed #ccc; padding-bottom: 10px;">✨ Key Benefits</h3>
+                <ul style="margin-left: 20px; list-style-type: square; margin-top: 10px;">
+                    <li>Enhances focus and cognitive concentration.</li>
+                    <li>Significantly reduces stress levels.</li>
+                    <li>Expands vocabulary and cultural awareness.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>📚 My Curated Collection</h2>
+            <p>Below are selections from my personal library. Click the titles to read reviews:</p>
+
+            <div class="book-grid">
+                
+                <a href="https://www.goodreads.com/book/show/3.Harry_Potter_and_the_Sorcerer_s_Stone" target="_blank" class="book-link">
+                    <div class="book-card">
+                        <img src="images/harrypotter.webp" alt="Harry Potter">
+                        <div class="book-details">
+                            <h3>Harry Potter Series</h3>
+                            <p>by J.K. Rowling</p>
+                            <p style="font-style: italic; color: #666; font-size: 0.9rem; margin-top: 5px;">"It does not do to dwell on dreams..."</p>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="https://www.goodreads.com/book/show/188572.The_Complete_Sherlock_Holmes" target="_blank" class="book-link">
+                    <div class="book-card">
+                        <img src="images/sherlock.jpg" alt="Sherlock Holmes">
+                        <div class="book-details">
+                            <h3>Sherlock Holmes</h3>
+                            <p>by Arthur Conan Doyle</p>
+                            <p style="font-style: italic; color: #666; font-size: 0.9rem; margin-top: 5px;">"Data! Data! Data! I can't make bricks without clay."</p>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="https://www.goodreads.com/book/show/19288230-the-power-of-your-subconscious-mind" target="_blank" class="book-link">
+                    <div class="book-card">
+                        <img src="images/subconscious.jpg" alt="Power of Subconscious Mind">
+                        <div class="book-details">
+                            <h3>Power of Mind</h3>
+                            <p>by Joseph Murphy</p>
+                            <p style="font-style: italic; color: #666; font-size: 0.9rem; margin-top: 5px;">"Change your thoughts, change your destiny."</p>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="https://www.goodreads.com/book/show/389627.Diary_of_a_Wimpy_Kid" target="_blank" class="book-link">
+                    <div class="book-card">
+                        <img src="images/wimpykid.jpg" alt="Wimpy Kid">
+                        <div class="book-details">
+                            <h3>Diary of a Wimpy Kid</h3>
+                            <p>by Jeff Kinney</p>
+                            <p style="font-style: italic; color: #666; font-size: 0.9rem; margin-top: 5px;">"I'll be famous one day..."</p>
+                        </div>
+                    </div>
+                </a>
+
+            </div>
+
+            <div style="text-align: center; margin-top: 30px;">
+                <p><strong>Recommended Platforms:</strong></p>
+                <p>
+                    <a href="https://goodreads.com" target="_blank" style="color:#d35400; font-weight:bold;">Goodreads</a> | 
+                    <a href="https://wattpad.com" target="_blank" style="color:#e67e22; font-weight:bold;">Wattpad</a>
+                </p>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>Created by Vriti Shah | Student ID: 14754295</p>
+        <p style="margin-top: 10px;">
+            Contact Me: <a href="mailto:Vriti.Shah@student.uts.edu.au">Vriti.Shah@student.uts.edu.au</a>
+        </p>
+    </footer>
+
+</body>
+</html>
